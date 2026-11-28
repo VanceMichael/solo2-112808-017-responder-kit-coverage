@@ -26,5 +26,19 @@
     "purpose": "public",
     "home": "A",
     "check_until": "2027-01-08T17:00:00+08:00"
+  },
+  {
+    "id": "E5",
+    "model": "BOX-A",
+    "purpose": "public",
+    "home": "D",
+    "check_until": "2026-12-08T09:35:00+08:00"
+  },
+  {
+    "id": "E6",
+    "model": "BOX-A",
+    "purpose": "public",
+    "home": "B",
+    "check_until": "2027-01-08T17:00:00+08:00"
   }
 ]

@@ -4,5 +4,11 @@
     "station": "A",
     "alternative": "B",
     "area": "GateWest"
+  },
+  {
+    "id": "U2",
+    "station": "D",
+    "alternative": "B",
+    "area": "GateSouth"
   }
 ]

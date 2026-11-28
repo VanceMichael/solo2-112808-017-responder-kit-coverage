@@ -16,5 +16,11 @@
     "kind": "training",
     "covered_area": null,
     "owner": "SchoolClub"
+  },
+  {
+    "id": "D",
+    "kind": "public",
+    "covered_area": "GateSouth",
+    "owner": "Unit7"
   }
 ]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "R1",
+    "station": "D",
+    "roster": "D3",
+    "equipment": "E5",
+    "service_note": "suspended",
+    "fact_at": "2026-12-08T09:35:00+08:00"
+  },
+  {
+    "id": "R2",
+    "station": "A",
+    "roster": "D1",
+    "equipment": "E2,E4",
+    "service_note": "reopen_requested",
+    "fact_at": "2026-12-08T10:12:00+08:00"
+  }
+]

@@ -27,3 +27,6 @@ stations 的 kind 是 public 或 training，covered_area 可以为空。assets �
 - `inspection` 包含 `id`、`asset`、`station`、`condition`、`inspected_at`。
 - `coverage_roster` 包含 `id`、`station`、`owner`、`extra_areas`、`from`、`to`。
 - `open_requests` 包含 `id`、`station`、`model`、`count`、`from`、`to`。
+
+`duty_receipts` 当值单位的现场业务回执。service_note 描述暂停或复岗的申报，配置用逗号分隔器材编号。任一记录都对应指定班次。
+- `duty_receipts` 包含 `id`、`station`、`roster`、`equipment`、`service_note`、`fact_at`。

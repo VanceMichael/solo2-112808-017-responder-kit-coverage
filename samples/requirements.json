@@ -16,5 +16,11 @@
     "station": "B",
     "model": "BOX-A",
     "min_count": 1
+  },
+  {
+    "id": "Q4",
+    "station": "D",
+    "model": "BOX-A",
+    "min_count": 1
   }
 ]

@@ -128,6 +128,20 @@ const references = [
     "",
     "assets",
     "model"
+  ],
+  [
+    "duty_receipts",
+    "station",
+    "",
+    "stations",
+    "id"
+  ],
+  [
+    "duty_receipts",
+    "roster",
+    "",
+    "coverage_roster",
+    "id"
   ]
 ];
 
@@ -145,6 +159,13 @@ test('来源中用于关联的记录编号可定位', () => {
   }
 });
 
-test('原始材料保留相关记录的关联或时点', () => {
+test('原始资料可按业务编号和时点交叉核对', () => {
   assert.ok(Date.parse(samples.inspection.find((row) => row.id === 'I1').inspected_at) < Date.parse(samples.transfers.find((row) => row.id === 'H3').fact_at));
+  const twoAreas = samples.cover_alternatives.filter(({ alternative }) => alternative === 'B');
+  const spareCapacity = samples.coverage_roster.find(({ station }) => station === 'B');
+  assert.ok(twoAreas.length > spareCapacity.extra_areas);
+  const request = samples.duty_receipts.find(({ station }) => station === 'A');
+  const arrival = samples.transfers.find(({ state }) => state === 'received');
+  assert.ok(request.equipment.split(',').includes(arrival.asset));
+  assert.ok(request.fact_at > arrival.fact_at);
 });
