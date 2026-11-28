@@ -1,0 +1,29 @@
+[
+  {
+    "id": "H1",
+    "handoff": "F1",
+    "asset": "E2",
+    "from": "B",
+    "to": "A",
+    "state": "dispatched",
+    "fact_at": "2026-12-08T08:40:00+08:00"
+  },
+  {
+    "id": "H2",
+    "handoff": "F2",
+    "asset": "E1",
+    "from": "A",
+    "to": "C",
+    "state": "expected",
+    "fact_at": "2026-12-08T09:00:00+08:00"
+  },
+  {
+    "id": "H3",
+    "handoff": "F1",
+    "asset": "E2",
+    "from": "B",
+    "to": "A",
+    "state": "received",
+    "fact_at": "2026-12-08T10:10:00+08:00"
+  }
+]

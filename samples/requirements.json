@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Q1",
+    "station": "A",
+    "model": "BOX-A",
+    "min_count": 1
+  },
+  {
+    "id": "Q2",
+    "station": "A",
+    "model": "PACK-R",
+    "min_count": 1
+  },
+  {
+    "id": "Q3",
+    "station": "B",
+    "model": "BOX-A",
+    "min_count": 1
+  }
+]

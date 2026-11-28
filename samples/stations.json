@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A",
+    "kind": "public",
+    "covered_area": "GateWest",
+    "owner": "Unit4"
+  },
+  {
+    "id": "B",
+    "kind": "public",
+    "covered_area": "GateEast",
+    "owner": "Unit9"
+  },
+  {
+    "id": "C",
+    "kind": "training",
+    "covered_area": null,
+    "owner": "SchoolClub"
+  }
+]

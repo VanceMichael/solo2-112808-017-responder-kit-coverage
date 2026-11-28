@@ -1,0 +1,30 @@
+[
+  {
+    "id": "E1",
+    "model": "BOX-A",
+    "purpose": "dual",
+    "home": "A",
+    "check_until": "2026-12-08T17:00:00+08:00"
+  },
+  {
+    "id": "E2",
+    "model": "BOX-A",
+    "purpose": "public",
+    "home": "B",
+    "check_until": "2027-01-08T17:00:00+08:00"
+  },
+  {
+    "id": "E3",
+    "model": "BOX-A",
+    "purpose": "training",
+    "home": "C",
+    "check_until": "2026-12-08T09:00:00+08:00"
+  },
+  {
+    "id": "E4",
+    "model": "PACK-R",
+    "purpose": "public",
+    "home": "A",
+    "check_until": "2027-01-08T17:00:00+08:00"
+  }
+]

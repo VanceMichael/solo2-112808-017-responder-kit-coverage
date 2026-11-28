@@ -1,0 +1,16 @@
+[
+  {
+    "id": "I1",
+    "asset": "E1",
+    "station": "A",
+    "condition": "used",
+    "inspected_at": "2026-12-08T09:40:00+08:00"
+  },
+  {
+    "id": "I2",
+    "asset": "E3",
+    "station": "C",
+    "condition": "held_for_cleaning",
+    "inspected_at": "2026-12-08T10:00:00+08:00"
+  }
+]
